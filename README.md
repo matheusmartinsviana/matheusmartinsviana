@@ -1,7 +1,6 @@
 # Olá ! 👋
 
-I’m Matheus Martins, a QA Analyst at @totvs who’s equally at home in frontend development and the full development lifecycle. When I’m not deep in testing, I take on freelance projects to keep things fresh. Based just outside Joinville, Brazil.
-
+I'm Matheus Martins, a Frontend Engineer at @TOTVS passionate about building modern web applications. I specialize in frontend development with React, Next.js, Angular, and TypeScript, while also working across the full software development lifecycle—from backend services and automation to deployment and product engineering. Outside of work, I build SaaS products and freelance solutions for businesses. Based just outside Joinville, Brazil.
 ## 🛠  Technologies and tools
 
 <a name="learning-now"></a>
