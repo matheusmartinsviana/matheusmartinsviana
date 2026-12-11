@@ -1,77 +1,48 @@
-# Olá ! 👋
+<h1 align="left">Matheus Viana</h1>
 
-I'm Matheus Martins, a Frontend Engineer at @TOTVS passionate about building modern web applications. I specialize in frontend development with React, Next.js, Angular, and TypeScript, while also working across the full software development lifecycle—from backend services and automation to deployment and product engineering. Outside of work, I build SaaS products and freelance solutions for businesses. Based just outside Joinville, Brazil.
-## 🛠  Technologies and tools
+<img src="https://readme-typing-svg.demolab.com/?lines=Frontend+engineer+at+TOTVS;Micro-frontends+%26+E2E+tests;AI+agents,+workflows+%26+fine-tuning&font=JetBrains+Mono&color=C3C8D0&width=520&height=36&pause=1500" alt="Frontend engineer at TOTVS. Micro-frontends and E2E tests. AI agents, workflows and fine-tuning." />
 
-<a name="learning-now"></a>
+Four years across the stack in Joinville, Brazil: frontend, test automation and full stack, with enough time in each to know how they fit together. I ship my own products on the side, and lately I'm going deep on **AI agents, workflows and fine-tuning models**.
 
-[<img src="https://img.shields.io/badge/JavaScript-282C34?logo=javascript&logoColor=F7DF1E" alt="JavaScript logo" title="JavaScript" height="25" />][tech_tools_anchor]
-&nbsp;
-[<img src="https://img.shields.io/badge/TypeScript-282C34?logo=typescript&logoColor=3178C6" alt="TypeScript logo" title="TypeScript" height="25" />][tech_tools_anchor]
-&nbsp;
-[<img src="https://img.shields.io/badge/HTML5-282C34?logo=html5&logoColor=E34F26" alt="HTML5 logo" title="HTML5" height="25" />][tech_tools_anchor]
-&nbsp;
-[<img src="https://img.shields.io/badge/CSS3-282C34?logo=css3&logoColor=1572B6" alt="CSS3 logo" title="CSS3" height="25" />][tech_tools_anchor]
-&nbsp;
-[<img src="https://img.shields.io/badge/Redux-282C34?logo=redux&logoColor=764ABC" alt="Redux logo" title="Redux" height="25" />][tech_tools_anchor]
-&nbsp;
-[<img src="https://img.shields.io/badge/ESLint-282C34?logo=eslint&logoColor=4B32C3" alt="ESLint logo" title="ESLint" height="25" />][tech_tools_anchor]
-&nbsp;
-[<img src="https://img.shields.io/badge/git-282C34?logo=git&logoColor=F05032" alt="git logo" title="git" height="25" />][tech_tools_anchor]
-&nbsp;
-[<img src="https://img.shields.io/badge/VS%20Code-282C34?logo=visual-studio-code&logoColor=007ACC" alt="Visual Studio Code logo" title="Visual Studio Code" height="25" />][tech_tools_anchor]
-&nbsp;
-[<img src="https://img.shields.io/badge/MongoDB-282C34?logo=mongodb&logoColor=47A248" alt="MongoDB logo" title="MongoDB" height="25" />][tech_tools_anchor]
-&nbsp;
-[<img src="https://img.shields.io/badge/Jest-282C34?logo=jest&logoColor=C21325" alt="Jest logo" title="Jest" height="25" />][tech_tools_anchor]
-&nbsp;
-[<img src="https://img.shields.io/badge/Sass-282C34?logo=sass&logoColor=CC6699" alt="Sass logo" title="Sass" height="25" />][learning_next_anchor]
-&nbsp;
-[<img src="https://img.shields.io/badge/Tailwind%20CSS-282C34?logo=tailwind-css&logoColor=38B2AC" alt="Tailwind CSS logo" title="Tailwind CSS" height="25" />][learning_next_anchor]
-&nbsp;
-[<img src="https://img.shields.io/badge/Node.js-282C34?logo=node.js&logoColor=339933" alt="Node.js logo" title="Node.js" height="25" />][learning_next_anchor]
-&nbsp;
-[<img src="https://img.shields.io/badge/Next.js-282C34?logo=next.js&logoColor=FFFFFF" alt="Next.js logo" title="Next.js" height="25" />][learning_next_anchor]
-&nbsp;
-[<img src="https://img.shields.io/badge/Express-282C34?logo=express&logoColor=FFFFFF" alt="Express.js logo" title="Express.js" height="25" />][learning_next_anchor]
-&nbsp;
-[<img src="https://img.shields.io/static/v1?label=&message=Figma&color=282C34&logo=figma&logoColor=F24E1E" alt="Figma logo" title="Figma" height="25" />][learning_next_anchor]
+[![Site](https://img.shields.io/badge/mviana.tech-282C34?style=flat-square&logo=googlechrome&logoColor=white)](https://mviana.tech)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-282C34?style=flat-square&logo=linkedin&logoColor=0077B5)](https://www.linkedin.com/in/matheusmartinsviana)
+[![Email](https://img.shields.io/badge/c@mviana.tech-282C34?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:c@mviana.tech)
 
-<a name="learning-next"></a>
+[![Stack](https://skillicons.dev/icons?i=ts,react,nextjs,angular,nodejs,java,spring,nestjs,postgres,mongodb,cypress,jest,docker,terraform,aws,git&theme=dark&perline=8)](https://mviana.tech)
 
-## 📖  What I am currently learning / improving on  
+> [!NOTE]
+> This README is rendered live on [mviana.tech/experience](https://mviana.tech/experience) by a small web component.
 
-[<img src="https://img.shields.io/badge/Java-282C34?logo=openjdk&logoColor=F89820" alt="Java logo" title="Java" height="25" />][tech_tools_anchor]
-&nbsp;
-[<img src="https://img.shields.io/badge/Software%20Testing-282C34?logo=testinglibrary&logoColor=E33332" alt="Software Testing logo" title="Software Testing" height="25" />][tech_tools_anchor]
-&nbsp;
-[<img src="https://img.shields.io/badge/SonarQube-282C34?logo=sonarqube&logoColor=4E9BCD" alt="SonarQube logo" title="SonarQube" height="25" />][tech_tools_anchor]
-&nbsp;
-[<img src="https://img.shields.io/badge/Android-282C34?logo=android&logoColor=3DDC84" alt="Android logo" title="Android" height="25" />][tech_tools_anchor]
-&nbsp;
-[<img src="https://img.shields.io/badge/React Native-282C34?logo=react&logoColor=61DAFB" alt="React Native logo" title="React Native" height="25" />][tech_tools_anchor]
+## Working with AI
 
-## 👾  What I am interested in learning at some point  
+- **Agent workflows:** multi-step AI workflows in daily engineering work (Kiro, MCP).
+- **MCP servers:** exposing tools to AI copilots.
+- **LLM-assisted docs and test design:** generating and reviewing with a human in the loop.
 
-[<img src="https://img.shields.io/badge/Go-282C34?logo=go&logoColor=00ADD8" alt="Go logo" title="Go (Golang)" height="25" />][learning_now_anchor]
-&nbsp;
+## What I ship
 
-## 🔍  Where to find me
+| | |
+|---|---|
+| **[Sobrou](https://sobrou.online)** | Personal finance in one calm screen. Angular PWA, Spring Boot ledger, Terraform and Caddy on AWS. |
+| **[DevDek](https://devdek.online)** | Every developer's GitHub becomes a collectible card. Expo app, NestJS API, team of two. |
+| **Rify** | Raffle platform with Pix payments and a draw anyone can verify (commit-reveal). |
+| **[Sumarista AI](https://sumaristaai.vercel.app)** | Turns a 40-page PDF into a structured summary. Live in production. |
+| **[Khronos](https://github.com/matheusmartinsviana/khronos-backend-api)** | Sales system for a real company: Node API and app. |
 
-<a href="https://stackoverflow.com/users/23561858/matheus" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Stack%20Overflow-282C34?logo=stackoverflow&logoColor=FE7A16" 
-       alt="Stack Overflow logo" 
-       title="Stack Overflow" 
-       height="25">
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/matheusmartinsviana/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/LinkedIn-282C34?logo=linkedin&logoColor=0077B5" 
-       alt="LinkedIn logo" 
-       title="LinkedIn" 
-       height="25">
-</a>
+<details>
+<summary><b>At work</b>: TOTVS, Ultra LIMS, Emer, MG Tech</summary>
 
-[tech_tools_anchor]: #olá--
-[learning_now_anchor]: #learning-now
-[learning_next_anchor]: #learning-next
+- **TOTVS** (2025 to now): own frontend delivery for the financial-logistics module. Architected a micro-frontend product from scratch (Module Federation, i18n, auth). E2E automation with Cypress wired to Jira and Zephyr Scale reporting.
+- **Ultra LIMS** (2024 to 2025): E2E test architecture from zero, wired into CI/CD on every deploy.
+- **Emer** (2023 to 2024): Stripe payment flows, MongoDB migrations with zero data loss, React tools for the ops team.
+- **MG Tech** (2023): ran a small web agency; cut client site load time by up to 50%.
+
+</details>
+
+<details>
+<summary><b>Hackathons</b>: 🥇 1st and 🥈 2nd place</summary>
+
+- 🥇 **Senac Hub × TOTVS Hackathon**: Epic.AI, a Jira integration that splits epics with a feedback loop. I ran the pitch.
+- 🥈 **Reuni Challenge 2024**, Lages: idea locked in the last two days, built in two.
+
+</details>
